@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<rss version="2.0">
+    <channel>
+      <title>数学与 AI 笔记</title>
+      <link>https://cauchy710.github.io</link>
+      <description>最近的10条笔记 on 数学与 AI 笔记</description>
+      <generator>Quartz -- quartz.jzhao.xyz</generator>
+      <item>
+    <title>00 深度学习 MOC</title>
+    <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/00-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-moc</link>
+    <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/00-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-moc</guid>
+    <description><![CDATA[ 深度学习学习路径 这篇笔记是我的深度学习学习总目录，按学习顺序排列。 Map of content 第一阶段：基本知识 本篇章介绍深度学习的基本概念.包括线性回归，逻辑回归 01深度学习基本概念三层基本概念 02线性回归 03梯度下降法 最基本的算法 04Normalization 为什么要进行数据标准化 06逻辑回归 05训练的基本知识 第二阶段：神经网络 07神经网络 08动手实现多分类神经网络 10优化神经网络 09指数加权平均和动量梯度下降 相关领域 math MOC → 数学基础补充 AI4math MOC → AI 数学应用 . ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:11 GMT</pubDate>
+  </item><item>
+    <title>Deep Dive into LLMs like GPT</title>
+    <link>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/deep-dive-into-llms-like-gpt</link>
+    <guid>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/deep-dive-into-llms-like-gpt</guid>
+    <description><![CDATA[ B站搬运视频 需要先记住下面的这个定义。 预训练 预训练就是在互联网文档上训练，得到一个基础模型。 预训练数据集 视频中以FineWeb 数据集来讲解。 各种大模型都有一些类似的数据集。把互联网庞大的数据处理为高质量的数据集，下面仅仅介绍几个处理方法。 URI过滤— 过滤掉垃圾网站 网页过滤 找到网页的优质内容，我们需要的是文本优质内容，网页源码有很多无用部分需要过滤。 语言过滤 设计决策：保留语言比例多少(65%比如)的网页。可能不擅长别的语言，因为根本就没见过 还有很多过滤方法，最终得到优质文本内容，得到FineWeb 数据集。注意这时得到的是原始文本数据。 tokenizer 词元划分 ... ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:11 GMT</pubDate>
+  </item><item>
+    <title>强凸函数</title>
+    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%BC%BA%E5%87%B8%E5%87%BD%E6%95%B0</link>
+    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%BC%BA%E5%87%B8%E5%87%BD%E6%95%B0</guid>
+    <description><![CDATA[ 凸优化问题 一言以蔽之，目标函数f 为凸 function，可行域D 为凸集。称为凸优化问题 凸函数的局部极小值 凸函数任一局部极小值点是全局最小值点。 证明 x^* 局部 \downarrow，y 比 x^* 更低，则 x^*,y 连线上点均比 f(x^*) 小。 严格凸函数 局部（全局）极小值存在，则唯一。 若不然，则一定有更小的点。 注意，严格凸函数也不一定存在最小值点。 最优不一定存在 如 e^x。 强凸函数 为什么引入强凸函数 希望最优值附近并不过于平坦，收敛快，易于进行收敛性误差分析，也就是希望有如下性质。 R_f(y,x)\ge C\|y-x\|^2. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
+  </item><item>
+    <title>地图</title>
+    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%9C%B0%E5%9B%BE</link>
+    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%9C%B0%E5%9B%BE</guid>
+    <description><![CDATA[ 根据GPT 学习杨书，自己做笔记。 凸函数 强凸函数. ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
+  </item><item>
+    <title>凸函数</title>
+    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%87%B8%E5%87%BD%E6%95%B0</link>
+    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%87%B8%E5%87%BD%E6%95%B0</guid>
+    <description><![CDATA[ 凸函数的定义： f(\lambda x+(1-\lambda)y)\le \lambda f(x)+(1-\lambda)f(y). ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
+  </item><item>
+    <title>Cauchy710的笔记网站</title>
+    <link>https://cauchy710.github.io/</link>
+    <guid>https://cauchy710.github.io/</guid>
+    <description><![CDATA[ 关于本站 这是我的个人知识库，主要记录数学、机器学习与计算机技能的学习。 网站地址 ： cauchy710.github.io/ 数学 最优化地图 人工智能 Deep Dive into LLMS 的讲解笔记 编程 Python PyTorch 关于笔记 本站内容持续修订，部分笔记仅代表当前阶段的理解。 . ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
+  </item><item>
+    <title>10机器学习</title>
+    <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</link>
+    <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
+  </item><item>
+    <title>标签索引</title>
+    <link>https://cauchy710.github.io/tags/</link>
+    <guid>https://cauchy710.github.io/tags/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
+  </item><item>
+    <title>大模型训练</title>
+    <link>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</link>
+    <guid>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
+  </item><item>
+    <title>深度学习入门</title>
+    <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/</link>
+    <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/</guid>
+    <description><![CDATA[  ]]></description>
+    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
+  </item>
+    </channel>
+  </rss>
