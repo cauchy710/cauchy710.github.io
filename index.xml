@@ -6,65 +6,65 @@
       <description>最近的10条笔记 on 数学与 AI 笔记</description>
       <generator>Quartz -- quartz.jzhao.xyz</generator>
       <item>
+    <title>Opencode-go</title>
+    <link>https://cauchy710.github.io/80%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E5%90%84%E7%B1%BB%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E8%AE%B0%E5%BD%95/opencode-go</link>
+    <guid>https://cauchy710.github.io/80%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%B3%BB%E7%BB%9F/%E5%90%84%E7%B1%BB%E8%BD%AF%E4%BB%B6%E5%AE%89%E8%A3%85%E8%AE%B0%E5%BD%95/opencode-go</guid>
+    <description><![CDATA[ 这篇笔记记录 OpenCode Go 的使用体验、订阅方式和额度限制。 主要用途： 基本的编程作业完成 安装软件，搭建个人网站（辅助） 浏览器插件去操作agent平台任务（前期主力）。 Obsidian-copilot插件整理内置笔记（体验感最佳） 如果同时使用其他工具、开发需求也不多，可以按实际用量决定是否续订。 简单介绍 opencode-go 是opencode推出的一个多模型提供订阅计划，你花钱能买到更多价值的模型api。有几种计划：go 10 美元、go-plus 40 美元、team 每人 20 美元，只推荐go计划。 具体情况可以看官网介绍链接 官网介绍链接 我列举了一些Go计划... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:06 GMT</pubDate>
+  </item><item>
+    <title>概率论基础</title>
+    <link>https://cauchy710.github.io/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/%E6%A6%82%E7%8E%87%E8%AE%BA%E5%9F%BA%E7%A1%80</link>
+    <guid>https://cauchy710.github.io/%E5%BC%BA%E5%8C%96%E5%AD%A6%E4%B9%A0/%E6%A6%82%E7%8E%87%E8%AE%BA%E5%9F%BA%E7%A1%80</guid>
+    <description><![CDATA[ 条件期望 E[X\mid Y=2] 是一个值。 而 E_{X}[X\mid Y] 是 Y 的函数，也是一个随机变量。一般写成\displaystyle E[X|Y] 性质 以下性质要么直接可以看出来，要么直接代入定义计算即可。再啰嗦一下，记住没有说明，\displaystyle E[X|Y]=E_{X}[X|Y] \begin{aligned} E[a\mid Y]&amp;=a,\\ E[aX+bZ\mid Y]&amp;=aE[X\mid Y]+bE[Z\mid Y]. ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:06 GMT</pubDate>
+  </item><item>
+    <title>04 map的examples</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/04-map%E7%9A%84examples</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/04-map%E7%9A%84examples</guid>
+    <description><![CDATA[ 例子 measurable transport； one-dimensional monotone rearrangement； Knothe map。 原子 atoms 即单点集有质量： \exists x_0\in X,\qquad \mu(\{x_0\})&gt;0. ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:06 GMT</pubDate>
+  </item><item>
+    <title>03transport</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/03transport</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/03transport</guid>
+    <description><![CDATA[ Transport map Transport map 设 \mu\in\mathcal P(X)，\nu\in\mathcal P(Y)。称 T:X\to Y 为 transport map，若 T_{\#}\mu=\nu. ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:06 GMT</pubDate>
+  </item><item>
+    <title>02push_measure</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/02push_measure</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/02push_measure</guid>
+    <description><![CDATA[ Push-forward 测度 给定一个测度空间\displaystyle (X,\mu,\mathcal{B}(X)),和一个映射(Borel 映射) T: T:X\to Y 可以定义Y中的测度。这个测度就叫\displaystyle Push-forwar d-measure （推前测度） Push-forward measure（image measure） 讨论的测度空间为 \bigl(X,\mu,\mathcal B(X)\bigr),\qquad 其中\mu\in\mathcal P(X) 是概率测度。给定一个映射T: T:X\to Y 则可定义 Y 中的概率测度 T_{\#}\m... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:05 GMT</pubDate>
+  </item><item>
+    <title>01介绍</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/01%E4%BB%8B%E7%BB%8D</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/01%E4%BB%8B%E7%BB%8D</guid>
+    <description><![CDATA[ Monge 与 Kantorovich Monge：运沙问题 Kantorovich：运输问题 离散运输问题 设 x_1,\dots,x_m 为出发点，y_1,\dots,y_n 为终点。记 \begin{cases} c_{ij}\ge 0,\qquad \sum_{i=1}^{m}\alpha_i=\sum_{j=1}^{n}\beta_j=1, &amp; \text{(1)}\\[4pt] r_{ij}\ \text{表示从 }x_i\to y_j\text{ 的 amount},\qquad r_{ij}\ge 0, &amp; \text{(2)}\\[4pt] \alpha_i=... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:05 GMT</pubDate>
+  </item><item>
+    <title>00MOC for Chapter1</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/00moc-for-chapter1</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/chapter1/00moc-for-chapter1</guid>
+    <description><![CDATA[ 本章结构： 重要约定：简化空间 我们规定全书中涉及的拓扑空间X，Y均为 局部紧（0点有一个紧的邻域） 可分separable complete 度量空间 不去细究的话，总可以认为空间是\displaystyle \mathbb{R}^{n} 事实上大部分定理和定义在\displaystyle \mathbb{R}^{n}下是很简单的，但是也有涉及更一般空间的证明 约定2：measure 1.所有的测度均为Borel measure，记作\displaystyle \mathcal{B}(X)。 博雷尔集即开集生成的\displaystyle \sigma-algebra。所有的开集包含在\di... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:05 GMT</pubDate>
+  </item><item>
+    <title>C0地图</title>
+    <link>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/c0%E5%9C%B0%E5%9B%BE</link>
+    <guid>https://cauchy710.github.io/%E6%9C%80%E4%BC%98%E4%BC%A0%E8%BE%93/c0%E5%9C%B0%E5%9B%BE</guid>
+    <description><![CDATA[ 参考用书，Figalli的这本An Invitation to Optimal Transport, Wasserstein Distances, and Gradient Flows 需要的前置知识： 测度论，必须学 泛函分析 概率论(初等) 优化，部分思路，尤其是对偶 介绍 最优传输 什么是最优传输，给定两个测度空间及其分布,\displaystyle (X,\mu),(Y,v)，和连接两个空间的代价函数\displaystyle c(x,y)。 目标是寻找把分布转移的最小cost转移策略，决策变量是策略。具体策略的形式有两种，取决于Monge问题和 Kantorovich问题。专业名词是... ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:05 GMT</pubDate>
+  </item><item>
+    <title>Cauchy710的笔记网站</title>
+    <link>https://cauchy710.github.io/</link>
+    <guid>https://cauchy710.github.io/</guid>
+    <description><![CDATA[ 关于本站 这是我的个人知识库，主要记录数学、机器学习与计算机技能的学习。 网站地址 ： cauchy710.github.io/ 数学 最优传输 C0地图 最优化 最优化地图 人工智能 Deep Dive into LLMS 的讲解笔记 概率论基础 信息产品 Opencode-go 项目 基于Numpy 实现反向传播和两层神经网络训练. ]]></description>
+    <pubDate>Wed, 30 Dec 2026 02:04:05 GMT</pubDate>
+  </item><item>
     <title>00 深度学习 MOC</title>
     <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/00-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-moc</link>
     <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/00-%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0-moc</guid>
     <description><![CDATA[ 深度学习学习路径 这篇笔记是我的深度学习学习总目录，按学习顺序排列。 Map of content 第一阶段：基本知识 本篇章介绍深度学习的基本概念.包括线性回归，逻辑回归 01深度学习基本概念三层基本概念 02线性回归 03梯度下降法 最基本的算法 04Normalization 为什么要进行数据标准化 06逻辑回归 05训练的基本知识 第二阶段：神经网络 07神经网络 08动手实现多分类神经网络 10优化神经网络 09指数加权平均和动量梯度下降 相关领域 math MOC → 数学基础补充 AI4math MOC → AI 数学应用 . ]]></description>
     <pubDate>Fri, 25 Dec 2026 04:18:11 GMT</pubDate>
-  </item><item>
-    <title>Deep Dive into LLMs like GPT</title>
-    <link>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/deep-dive-into-llms-like-gpt</link>
-    <guid>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/deep-dive-into-llms-like-gpt</guid>
-    <description><![CDATA[ B站搬运视频 需要先记住下面的这个定义。 预训练 预训练就是在互联网文档上训练，得到一个基础模型。 预训练数据集 视频中以FineWeb 数据集来讲解。 各种大模型都有一些类似的数据集。把互联网庞大的数据处理为高质量的数据集，下面仅仅介绍几个处理方法。 URI过滤— 过滤掉垃圾网站 网页过滤 找到网页的优质内容，我们需要的是文本优质内容，网页源码有很多无用部分需要过滤。 语言过滤 设计决策：保留语言比例多少(65%比如)的网页。可能不擅长别的语言，因为根本就没见过 还有很多过滤方法，最终得到优质文本内容，得到FineWeb 数据集。注意这时得到的是原始文本数据。 tokenizer 词元划分 ... ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:11 GMT</pubDate>
-  </item><item>
-    <title>强凸函数</title>
-    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%BC%BA%E5%87%B8%E5%87%BD%E6%95%B0</link>
-    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%BC%BA%E5%87%B8%E5%87%BD%E6%95%B0</guid>
-    <description><![CDATA[ 凸优化问题 一言以蔽之，目标函数f 为凸 function，可行域D 为凸集。称为凸优化问题 凸函数的局部极小值 凸函数任一局部极小值点是全局最小值点。 证明 x^* 局部 \downarrow，y 比 x^* 更低，则 x^*,y 连线上点均比 f(x^*) 小。 严格凸函数 局部（全局）极小值存在，则唯一。 若不然，则一定有更小的点。 注意，严格凸函数也不一定存在最小值点。 最优不一定存在 如 e^x。 强凸函数 为什么引入强凸函数 希望最优值附近并不过于平坦，收敛快，易于进行收敛性误差分析，也就是希望有如下性质。 R_f(y,x)\ge C\|y-x\|^2. ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
-  </item><item>
-    <title>地图</title>
-    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%9C%B0%E5%9B%BE</link>
-    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%9C%B0%E5%9B%BE</guid>
-    <description><![CDATA[ 根据GPT 学习杨书，自己做笔记。 凸函数 强凸函数. ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
-  </item><item>
-    <title>凸函数</title>
-    <link>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%87%B8%E5%87%BD%E6%95%B0</link>
-    <guid>https://cauchy710.github.io/gpt%E6%9C%80%E4%BC%98%E5%8C%96/%E5%87%B8%E5%87%BD%E6%95%B0</guid>
-    <description><![CDATA[ 凸函数的定义： f(\lambda x+(1-\lambda)y)\le \lambda f(x)+(1-\lambda)f(y). ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:10 GMT</pubDate>
-  </item><item>
-    <title>Cauchy710的笔记网站</title>
-    <link>https://cauchy710.github.io/</link>
-    <guid>https://cauchy710.github.io/</guid>
-    <description><![CDATA[ 关于本站 这是我的个人知识库，主要记录数学、机器学习与计算机技能的学习。 网站地址 ： cauchy710.github.io/ 数学 最优化地图 人工智能 Deep Dive into LLMS 的讲解笔记 项目 基于Numpy 实现反向传播和两层神经网络训练. ]]></description>
-    <pubDate>Tue, 29 Dec 2026 15:19:17 GMT</pubDate>
-  </item><item>
-    <title>10机器学习</title>
-    <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</link>
-    <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
-  </item><item>
-    <title>标签索引</title>
-    <link>https://cauchy710.github.io/tags/</link>
-    <guid>https://cauchy710.github.io/tags/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
-  </item><item>
-    <title>大模型训练</title>
-    <link>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</link>
-    <guid>https://cauchy710.github.io/%E5%A4%A7%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
-  </item><item>
-    <title>深度学习入门</title>
-    <link>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/</link>
-    <guid>https://cauchy710.github.io/10%E6%9C%BA%E5%99%A8%E5%AD%A6%E4%B9%A0/%E6%B7%B1%E5%BA%A6%E5%AD%A6%E4%B9%A0%E5%85%A5%E9%97%A8/</guid>
-    <description><![CDATA[  ]]></description>
-    <pubDate>Fri, 25 Dec 2026 04:18:30 GMT</pubDate>
   </item>
     </channel>
   </rss>
